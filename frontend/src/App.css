@@ -1,0 +1,40 @@
+/* src/App.css - supporting styles for the Cyber theme */
+
+.App {
+  min-height: 100vh;
+  display:flex;
+  flex-direction:column;
+}
+
+/* Auth container - floating card centered */
+.auth-container{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding: 36px;
+  background: radial-gradient(600px 300px at 10% 10%, rgba(74,155,255,0.02), transparent);
+}
+
+.auth-form-wrapper{
+  width:100%;
+  max-width:460px;
+  border-radius:14px;
+  padding:32px;
+  box-shadow: 0 20px 80px rgba(0,0,0,0.6);
+  border:1px solid rgba(255,255,255,0.03);
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.auth-form-wrapper:hover{ transform: translateY(-6px); box-shadow: 0 26px 90px rgba(0,0,0,0.75); }
+
+/* Logo/title */
+.logo-title{ font-size:2rem; color:var(--primary); font-weight:800; margin-bottom:6px; letter-spacing:0.6px; }
+.subtitle{ color:var(--muted); margin-bottom:18px; }
+
+/* Auth link style */
+.auth-link{ margin-top:14px; font-size:0.95rem; color:var(--muted); }
+.link-text{ color:var(--accent); font-weight:700; }
+
+/* Tiny utility */
+.center { display:flex; align-items:center; justify-content:center; }

@@ -1,0 +1,73 @@
+/* src/pages/DashboardPage.css - updated grid, spacing, card visuals */
+
+.dashboard-container {
+  min-height: 100vh;
+}
+
+.dashboard-content-wrapper {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 28px;
+}
+
+/* header */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(255,255,255,0.03);
+  margin-bottom: 28px;
+}
+.welcome-message { font-size: 1.8rem; color: var(--color-text-dark); }
+
+.nav-links { display:flex; gap:12px; align-items:center; }
+
+/* Grid layout */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1.9fr;
+  gap: 28px;
+  align-items: start;
+}
+
+/* Input column – vertical stacking with breathing room */
+.input-column { display:flex; flex-direction:column; gap:20px; }
+
+/* Card tweaks */
+.card { padding: 20px; border-radius: 12px; }
+.card .card-title { font-size: 1.15rem; color: var(--color-text-dark); }
+
+/* Expense list card specifics */
+.expense-list-card { overflow-x:auto; padding: 16px; }
+
+/* Buttons */
+.btn-inline {
+  display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:999px;
+}
+
+/* Summary small top area to show monthly summary bar */
+.monthly-summary {
+  margin-top: 8px;
+  margin-bottom: 16px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap: 12px;
+}
+.summary-text { font-weight:600; color: var(--color-muted); }
+
+/* Filters row */
+.filters-row {
+  display:flex; gap:10px; align-items:center; margin-bottom: 12px;
+}
+
+/* Loading & error messages */
+.error-message { color: #ffb4b4; background: rgba(255,0,0,0.03); padding:8px;border-radius:8px; }
+.loading-message { opacity:0.8; text-align:center; padding:18px; }
+
+/* Responsive tweak */
+@media (max-width: 880px) {
+  .dashboard-grid { grid-template-columns: 1fr; }
+  .nav-links { flex-wrap: wrap; gap: 8px; }
+}
